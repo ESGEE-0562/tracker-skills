@@ -1,0 +1,22 @@
+{
+  "sports-tracker-product-discovery": {
+    "source": "sports-tracker-product-discovery/SKILL.md",
+    "sha256": "6066924f1ffa971317a7c269c1e2e8255b2c4cfa8e8f9273c8c8493fc32ba5ec"
+  },
+  "sports-tracker-competitive-analysis": {
+    "source": "sports-tracker-competitive-analysis/SKILL.md",
+    "sha256": "a60045b042d6de8b35cf7d0a4548a0a50440a0de4e1b6365a9636a9859631f30"
+  },
+  "sports-tracker-product-requirements": {
+    "source": "sports-tracker-product-requirements/SKILL.md",
+    "sha256": "fe6d2775b19c362faf4ae73830886a90eaf207f2ebe88a6d5025ff8b5a2fdb03"
+  },
+  "sports-tracker-risk-review": {
+    "source": "sports-tracker-risk-review/SKILL.md",
+    "sha256": "5f87ab210c083e105c2cab39d08da998c46949e742e10ccf2bc491d9363dc0f8"
+  },
+  "sports-tracker-growth-validation": {
+    "source": "sports-tracker-growth-validation/SKILL.md",
+    "sha256": "3a00851de63ef3a343582d332be3987ee0c8d6aef1d9df8d18b4e8884da60366"
+  }
+}

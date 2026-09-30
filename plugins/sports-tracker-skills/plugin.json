@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sports-tracker-skills",
+  "version": "0.1.0",
+  "description": "Discovery, competitive analysis, physical product requirements, risk review and growth validation for tracker-carrying sports apparel.",
+  "author": {
+    "name": "Sarah"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Sports Tracker Skills",
+        "shortDescription": "Tracker apparel discovery",
+        "longDescription": "Five reusable workflows for researching and developing sports apparel that carries existing watches or tracking devices. Uses the current project brief and preserves approval gates.",
+        "developerName": "Sarah",
+        "category": "Productivity"
+      }
+    }
+  }
+}

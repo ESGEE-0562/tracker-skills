@@ -1,0 +1,15 @@
+{
+  "name": "sports-tracker",
+  "interface": {
+    "displayName": "Sports Tracker"
+  },
+  "plugins": [
+    {
+      "name": "sports-tracker-skills",
+      "source": {
+        "source": "local",
+        "path": "./plugins/sports-tracker-skills"
+      }
+    }
+  ]
+}
