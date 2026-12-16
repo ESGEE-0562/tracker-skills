@@ -1,11 +1,11 @@
-# Sports Tracker Skills
+# VELYN Skills
 
 Marketplace distribution package. GitHub publication does not confirm workspace import or installed-client loading. Verify those separately.
 
 ## Structure
 
 - Marketplace: **Sports Tracker**, catalog at `.agents/plugins/marketplace.json`.
-- Plugin: **Sports Tracker Skills**, version `0.1.1`, under `plugins/sports-tracker-skills`.
+- Plugin: **VELYN Skills**, version `0.1.1`, under `plugins/sports-tracker-skills`.
 - Five skills: product discovery, competitive analysis, product requirements, risk review and growth validation.
 - Repository: `ESGEE-0562/tracker-skills`, supplied by Sarah. Repository visibility was public at preparation. Include reusable methods only; keep project briefs and research outside this repository.
 
