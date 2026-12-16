@@ -2,7 +2,7 @@ from pathlib import Path
 import argparse
 import hashlib
 import json
-import shutil
+import re
 
 ROOT = Path(__file__).resolve().parents[1]
 NAMES = [
@@ -13,11 +13,20 @@ NAMES = [
     "sports-tracker-growth-validation",
 ]
 
+PRIVATE_PROJECT_CONTEXT = re.compile(
+    r"\n<!-- private-project-context -->\n.*?\n<!-- /private-project-context -->\n",
+    re.DOTALL,
+)
+
+
 def build(library):
     sources = {}
     for name in NAMES:
         path = library / name / "SKILL.md"
-        sources[name] = path.read_bytes()
+        public_text = PRIVATE_PROJECT_CONTEXT.sub("", path.read_text(encoding="utf-8"))
+        if "private-project-context" in public_text:
+            raise SystemExit(f"Unbalanced private project context in {path}")
+        sources[name] = public_text.encode("utf-8")
     target = ROOT / "plugins" / "sports-tracker-skills" / "skills"
     existing = {p.name for p in target.iterdir()} if target.exists() else set()
     unexpected = existing - set(NAMES)

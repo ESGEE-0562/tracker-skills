@@ -1,7 +1,7 @@
 {
   "sports-tracker-product-discovery": {
     "source": "sports-tracker-product-discovery/SKILL.md",
-    "sha256": "6066924f1ffa971317a7c269c1e2e8255b2c4cfa8e8f9273c8c8493fc32ba5ec"
+    "sha256": "d4fde3a7c30851efc46e25d1e748a2d576334283d961cd595f994b2ddce079fa"
   },
   "sports-tracker-competitive-analysis": {
     "source": "sports-tracker-competitive-analysis/SKILL.md",
@@ -9,14 +9,14 @@
   },
   "sports-tracker-product-requirements": {
     "source": "sports-tracker-product-requirements/SKILL.md",
-    "sha256": "fe6d2775b19c362faf4ae73830886a90eaf207f2ebe88a6d5025ff8b5a2fdb03"
+    "sha256": "e6a91cd599c089f43600438d6bf9b565ca1b6671a7687cd701d166e89ba7565d"
   },
   "sports-tracker-risk-review": {
     "source": "sports-tracker-risk-review/SKILL.md",
-    "sha256": "5f87ab210c083e105c2cab39d08da998c46949e742e10ccf2bc491d9363dc0f8"
+    "sha256": "3a8433f2694ea471b1fc7e3f8b4ccbbb35145d0df2b6c98d5389260ca1c49c2b"
   },
   "sports-tracker-growth-validation": {
     "source": "sports-tracker-growth-validation/SKILL.md",
-    "sha256": "3a00851de63ef3a343582d332be3987ee0c8d6aef1d9df8d18b4e8884da60366"
+    "sha256": "6ba52b61181401267fcb9ca94474115187ea3213199a199eda369210a3dd6991"
   }
 }

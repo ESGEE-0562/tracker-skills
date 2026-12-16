@@ -31,6 +31,9 @@ def validate():
         assert re.search(r"^description: \S.+$", frontmatter, re.M)
         assert len(name) <= 64 and re.fullmatch(r"[a-z0-9-]+", name)
         assert hashlib.sha256(skill.read_bytes()).hexdigest() == hashes[name]["sha256"]
+        assert not re.search(
+            r"private-project-context|(?:docs|drive)\.google\.com/|\bINSTRUCTIONS\b", text
+        ), f"Private project reference in {skill}"
     for path in ROOT.rglob("*"):
         if ".git" in path.relative_to(ROOT).parts:
             continue

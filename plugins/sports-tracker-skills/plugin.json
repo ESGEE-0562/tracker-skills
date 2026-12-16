@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "sports-tracker-skills",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Discovery, competitive analysis, physical product requirements, risk review and growth validation for tracker-carrying sports apparel.",
   "author": {
     "name": "Sarah"
